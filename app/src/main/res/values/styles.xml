@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalendarHeader">CalenderHeader
+            <item name="android:layout_width">0dp</item>
+            <item name="android:layout_height">40dp</item>
+            <item name="android:layout_columnWeight">1</item>
+            <item name="android:gravity">center</item>
+            <item name="android:textStyle">bold</item>
+            <item name="android:textColor">#000000</item>
+    </style>
+
+    <style name="CalendarCell">CalendarCell
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#333333</item>
+    </style>
+
+    <!-- res/values/styles.xml -->
+    <style name="CustomCalendarDate" parent="@android:style/TextAppearance.Small">
+        <item name="android:textColor">#000000</item> <!-- Date color -->
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="CustomCalendarWeekDay" parent="@android:style/TextAppearance.Small">
+        <item name="android:textColor">#444444</item> <!-- Weekday color -->
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

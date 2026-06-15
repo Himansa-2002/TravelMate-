@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#E8E9E4"
+    android:id="@+id/main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#DBE4C9"
+        android:padding="16dp">
+
+        <!-- PACKING label -->
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="67dp"
+            android:layout_marginTop="20dp"
+            android:paddingBottom="8dp">
+
+            <!-- Back button -->
+
+            <ImageButton
+                android:id="@+id/backButton"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="8dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/back03"
+                android:src="@drawable/back02" />
+
+            <TextView
+                android:id="@+id/titleText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_marginStart="61dp"
+                android:text="@string/my_check_list"
+                android:textColor="#3A3A3A"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/addItemButton"
+                android:layout_width="133dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="3dp"
+                android:backgroundTint="#F97A00"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp"
+                android:text="@string/add_new_list"
+                android:textColor="#3A3A3A"
+                android:textSize="14sp" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/packingText1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/packing_1"
+            android:textSize="16sp"
+            android:textColor="#3A3A3A"
+            android:background="@drawable/outline_pill"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Checklist 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/calendar"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/passport"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/credit_debit_card"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/phone_and_charger"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/camera"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/travel_guidbook"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <!-- PACKING label -->
+        <TextView
+            android:id="@+id/packingText2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/packing_2"
+            android:textSize="16sp"
+            android:textColor="#3A3A3A"
+            android:background="@drawable/outline_pill"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Checklist 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/calendar"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/backpack"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/first_aid_kit"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/pair_of_shoes"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/water_botle"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <!-- PACKING label -->
+        <TextView
+            android:id="@+id/packingText3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/packing_3"
+            android:textSize="16sp"
+            android:textColor="#3A3A3A"
+            android:background="@drawable/outline_pill"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Checklist 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/calendar"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/light_clothing"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/towel"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/sandals"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/sun_hat"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="#386641"
+                android:text="@string/jacket"
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

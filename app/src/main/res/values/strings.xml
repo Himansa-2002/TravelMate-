@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">TravelMate</string>
+
+    <!-- App name -->
+    <string name="travelmate">TravelMate</string>
+
+    <!-- Welcome page -->
+    <string name="explorer_the_world_nmanage_your_trip_with_our_app">Explorer The World\nManage Your Trip With Our App</string>
+    <string name="let_s_go"><![CDATA[Let\'s go >]]></string>
+
+    <!-- Greetings & User Placeholder -->
+    <string name="good_morning">Good morning</string>
+    <string name="john_doe">john Doe</string>
+    <string name="no_tour_planned_yet">no_tour_planned_yet</string>
+    <string name="good_morning02">Good Morning</string>
+    <string name="john_doe02">john Doe</string>
+    <string name="good_morning03">Good Morning</string>
+    <string name="john_doe03">john Doe</string>
+
+    <!-- Navigation Strings -->
+    <string name="check_list">check_list</string>
+    <string name="my_tour">My Tour</string>
+    <string name="profile">Profile</string>
+    <string name="search">Search</string>
+    <string name="chech_list02">Check List</string>
+    <string name="my_tour02">My Tour</string>
+    <string name="profile02">Profile</string>
+    <string name="search02">Search</string>
+    <string name="chech_list03">Chech List</string>
+    <string name="my_tour03">My Tour</string>
+    <string name="profile03">Profile</string>
+    <string name="search03">Search</string>
+
+    <!-- Calendar -->
+    <string name="january_2023">january_2023</string>
+    <string name="_1_event">1 EVENT</string>
+    <string name="january_2023_03">JANUARY, 2023</string>
+    <string name="_1_event02">1 EVENT</string>
+
+    <!-- Headers -->
+    <string name="add_tour_reminder">Add tour reminder</string>
+    <string name="my_check_list">My check list</string>
+    <string name="tour_details">Tour details</string>
+    <string name="add_tour_reminder02">Add tour reminder</string>
+    <string name="tour_details02">Tour details</string>
+
+    <!-- Add Tour -->
+    <string name="date">Date</string>
+    <string name="what_s_the_tour_about">What\'s the tour about</string>
+    <string name="location">Location</string>
+    <string name="remarks">Remarks</string>
+    <string name="date02">Date</string>
+    <string name="what_s_the_tour_about02">What\'s the tour about</string>
+    <string name="location03">Location</string>
+    <string name="remarks02">Remarks</string>
+
+    <!-- Trip Details -->
+    <string name="_27_aug_2025_10_00am">27 : AUG : 2025 10.00am</string>
+    <string name="golden_pavilion_tracking_with_buddies">Golden Pavilion Tracking with Buddies</string>
+    <string name="kyoto_japan">kyoto_japan</string>
+    <string name="_27_aug_2025_02">27 : AUG : 2025</string>
+    <string name="_10_oo_am_in_the_morning02">10.oo am - in the morning</string>
+    <string name="golden_pavilion_tracking_with_buddies02">Golden Pavilion, Tracking with Buddies</string>
+    <string name="location02">Location</string>
+    <string name="kyoto_japan02">Kyoto, Japan</string>
+    <string name="have_to_take_permission_before_to_night_stay_call_buddies_before_and_get_confirmation_from_them02">Have to take permission before to night stay. Call buddies before and get confirmation from them</string>
+    <string name="_28_aug_2025_02">28 : AUG : 2025</string>
+    <string name="_5_00_am_in_the_morning">5.00 am - in the morning</string>
+    <string name="mount_fuji_tracking_with_buddies">Mount Fuji, Tracking with Buddies</string>
+    <string name="location04">Location</string>
+    <string name="honshu_island_japan">Honshu Island, Japan</string>
+    <string name="contact_friends_early_and_confirm_their_availability">Contact friends early and confirm their availability</string>
+    <string name="_27_aug_2025_10_00am_02">27 : AUG : 2025 10.00am</string>
+    <string name="golden_pavilion_tracking_with_buddies03">Golden Pavilion Tracking with Buddies</string>
+    <string name="kyoto_japan03">Kyoto, Japan</string>
+    <string name="_28_aug_2025_10_00am_02">28 : AUG : 2025 10.00am</string>
+    <string name="mount_fuji_tracking_with_buddies03">Mount Fuji, Tracking with Buddies</string>
+    <string name="honshu_island_japan02">Honshu Island, Japan</string>
+
+    <!-- Check list -->
+    <string name="packing_1">PACKING 1</string>
+    <string name="passport">Passport</string>
+    <string name="credit_debit_card">Credit/debit card</string>
+    <string name="phone_and_charger">Phone and charger</string>
+    <string name="camera">Camera</string>
+    <string name="travel_guidbook">Travel guidbook</string>
+
+    <string name="packing_2">PACKING 2</string>
+    <string name="backpack">Backpack</string>
+    <string name="first_aid_kit">First aid kit</string>
+    <string name="pair_of_shoes">Pair of shoes</string>
+    <string name="water_botle">water botle</string>
+
+    <string name="packing_3">PACKING 3</string>
+    <string name="light_clothing">Light clothing</string>
+    <string name="towel">Towel</string>
+    <string name="sandals">Sandals</string>
+    <string name="sun_hat">Sun hat</string>
+    <string name="jacket">Jacket</string>
+
+    <!-- Buttons -->
+    <string name="add_tour">+ Add tour</string>
+    <string name="add_tour02">+ Add tour</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="back02">Back</string>
+    <string name="add_new_list">+ Add new list</string>
+    <string name="back03">Back</string>
+    <string name="save02">Save</string>
+    <string name="back04">Back</string>
+    <string name="edit02">Edit</string>
+    <string name="add_tour03">+ Add tour</string>
+</resources>
